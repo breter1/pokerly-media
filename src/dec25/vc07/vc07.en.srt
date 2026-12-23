@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:02,351
+Rockets, cowboys, snowmen
+
+2
+00:00:02,351 --> 00:00:04,140
+Do you know every nickname?
+
+3
+00:00:04,140 --> 00:00:05,495
+Rockets: pocket aces,
+
+4
+00:00:05,495 --> 00:00:07,230
+the best start in poker
+
+5
+00:00:07,230 --> 00:00:09,298
+Cowboys: pocket kings
+
+6
+00:00:09,298 --> 00:00:11,088
+Ladies: pocket queens
+
+7
+00:00:11,088 --> 00:00:12,838
+Big slick: ace-king
+
+8
+00:00:12,838 --> 00:00:15,014
+Strong, but it often misses
+
+9
+00:00:15,014 --> 00:00:16,694
+Snowmen: two eights
+
+10
+00:00:16,694 --> 00:00:18,150
+Look at the shape
+
+11
+00:00:18,150 --> 00:00:19,098
+And aces and eights
+
+12
+00:00:19,098 --> 00:00:20,875
+is the dead man's hand:
+
+13
+00:00:20,875 --> 00:00:22,605
+Wild Bill Hickok's cards
+
+14
+00:00:22,605 --> 00:00:25,530
+when he was shot in 1876

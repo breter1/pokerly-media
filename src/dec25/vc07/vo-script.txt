@@ -1,0 +1,11 @@
+# vc07 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.84|Rockets, cowboys, snowmen. Do you know every nickname?
+4.14|3.09|Rockets: pocket aces, the best start in poker.
+7.23|2.07|Cowboys: pocket kings.
+9.30|1.79|Ladies: pocket queens.
+11.09|3.93|Big slick: ace-king. Strong, but it often misses.
+15.01|3.14|Snowmen: two eights. Look at the shape.
+18.15|7.38|And aces and eights is the dead man's hand: Wild Bill Hickok's cards when he was shot in 1876.
+25.53|3.60|Save this chart for your next game.

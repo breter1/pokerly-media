@@ -1,0 +1,10 @@
+# vl07 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.27|You check. Leo bets. Can you raise now?
+3.57|3.76|Yes. It's called a check-raise, and it's allowed in most games.
+7.33|4.57|You check, someone bets, and when it comes back, you raise.
+11.89|3.55|It can mean a strong hand, or a brave bluff.
+15.44|3.73|Some home games ban it, so agree before you start.
+19.18|3.17|Save this for your next game.
+22.35|8.08|Your turn: you check, then Leo, the last to act, checks too. Can you bet now? Comment your answer.
