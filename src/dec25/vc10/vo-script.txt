@@ -1,0 +1,12 @@
+# vc10 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.65|Same ace, but a weaker kicker. How often do you lose?
+3.95|3.41|Ace-queen against ace-king: you lose 72%.
+7.37|2.02|Ace-jack: 71%.
+9.39|2.12|Ace-ten: 71%.
+11.51|1.97|Ace-nine: 72%.
+13.48|2.07|Ace-five: 70%.
+15.55|2.27|Ace-two: 71%.
+17.82|5.66|Queen or two, it barely matters. Against a better ace, you lose about 7 times in 10.
+23.48|3.46|Save this chart for your next game.

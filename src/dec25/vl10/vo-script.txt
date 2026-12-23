@@ -1,0 +1,10 @@
+# vl10 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|4.62|Blinds are 1 and 2. Before the deal, Leo puts in 4. What's that?
+4.92|3.89|A straddle: an extra blind, twice the big blind.
+8.80|3.27|Usually it's the player on the big blind's left.
+12.07|5.03|Then the action starts on Leo's left, and Leo acts last before the flop.
+17.11|3.22|It's a house rule, so agree before you start.
+20.33|3.36|Save this for your next game.
+23.69|8.59|Your turn: Leo straddles to 4, and everyone just calls. Can Leo still raise? Comment your answer.

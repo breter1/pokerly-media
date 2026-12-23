@@ -1,0 +1,71 @@
+1
+00:00:00,300 --> 00:00:01,214
+Blinds are 1 and 2
+
+2
+00:00:01,214 --> 00:00:03,071
+Before the deal, Leo puts in 4
+
+3
+00:00:03,071 --> 00:00:04,915
+What's that?
+
+4
+00:00:04,915 --> 00:00:06,943
+A straddle: an extra blind,
+
+5
+00:00:06,943 --> 00:00:08,805
+twice the big blind
+
+6
+00:00:08,805 --> 00:00:09,777
+Usually it's the player
+
+7
+00:00:09,777 --> 00:00:12,073
+on the big blind's left
+
+8
+00:00:12,073 --> 00:00:13,126
+Then the action starts
+
+9
+00:00:13,126 --> 00:00:13,997
+on Leo's left,
+
+10
+00:00:13,997 --> 00:00:15,111
+and Leo acts last
+
+11
+00:00:15,111 --> 00:00:17,106
+before the flop
+
+12
+00:00:17,106 --> 00:00:17,938
+It's a house rule,
+
+13
+00:00:17,938 --> 00:00:20,328
+so agree before you start
+
+14
+00:00:20,328 --> 00:00:23,686
+Save this for your next game
+
+15
+00:00:23,686 --> 00:00:26,121
+Your turn: Leo straddles to 4,
+
+16
+00:00:26,121 --> 00:00:27,943
+and everyone just calls
+
+17
+00:00:27,943 --> 00:00:29,557
+Can Leo still raise?
+
+18
+00:00:29,557 --> 00:00:32,280
+Comment your answer
