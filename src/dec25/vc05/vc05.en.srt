@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:01,713
+Six seats at the table
+
+2
+00:00:01,713 --> 00:00:03,583
+Do you know every name?
+
+3
+00:00:03,583 --> 00:00:05,460
+Under the gun: first to act,
+
+4
+00:00:05,460 --> 00:00:07,044
+with the pressure on
+
+5
+00:00:07,044 --> 00:00:09,479
+Hijack: it can steal the blinds
+
+6
+00:00:09,479 --> 00:00:11,388
+before the last two seats
+
+7
+00:00:11,388 --> 00:00:13,474
+Cutoff: it can cut off the button
+
+8
+00:00:13,474 --> 00:00:15,128
+by raising first
+
+9
+00:00:15,128 --> 00:00:17,354
+Button: the dealer's seat
+
+10
+00:00:17,354 --> 00:00:19,611
+It acts last after the flop
+
+11
+00:00:19,611 --> 00:00:21,593
+Small blind: half a bet,
+
+12
+00:00:21,593 --> 00:00:23,630
+paid before the cards come
+
+13
+00:00:23,630 --> 00:00:24,938
+Big blind: a full bet
+
+14
+00:00:24,938 --> 00:00:27,341
+It acts last before the flop

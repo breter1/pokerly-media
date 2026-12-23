@@ -1,0 +1,11 @@
+# vc05 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.28|Six seats at the table. Do you know every name?
+3.58|3.46|Under the gun: first to act, with the pressure on.
+7.04|4.34|Hijack: it can steal the blinds before the last two seats.
+11.39|3.74|Cutoff: it can cut off the button by raising first.
+15.13|4.48|Button: the dealer's seat. It acts last after the flop.
+19.61|4.02|Small blind: half a bet, paid before the cards come.
+23.63|3.71|Big blind: a full bet. It acts last before the flop.
+27.34|3.64|Save this chart for your next game.

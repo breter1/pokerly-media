@@ -1,0 +1,10 @@
+# vl05 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|4.29|Everyone just calls. You're the big blind. Can you still raise?
+4.59|4.18|Yes. You already put in a full bet, so it comes back to you.
+8.77|4.29|You can check, or raise. That's the big blind's option.
+13.06|3.78|If someone raised, you call, raise or fold, as usual.
+16.84|3.96|And the dealer waits: no flop until you act.
+20.80|3.27|Save this for your next game.
+24.07|9.34|Your turn: everyone calls. You raise from the big blind. Can Leo, who called first, raise again? Comment your answer.
