@@ -1,0 +1,11 @@
+# vc06 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.10|Five cards on the board. How often does it pair?
+3.40|2.53|About half the time: 49%.
+5.93|3.65|Three of one suit: 37%, so a flush is possible.
+9.58|2.39|Two pairs on the board: 5%.
+11.97|2.16|Four of one suit: 4%.
+14.13|1.84|Three of a kind: 2%.
+15.97|4.04|And all five of one suit: about 1 time in 500.
+20.00|3.46|Save this chart for your next game.

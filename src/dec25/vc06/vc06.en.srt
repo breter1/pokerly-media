@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,515
+Five cards on the board
+
+2
+00:00:01,515 --> 00:00:03,397
+How often does it pair?
+
+3
+00:00:03,397 --> 00:00:05,930
+About half the time: 49%
+
+4
+00:00:05,930 --> 00:00:07,854
+Three of one suit: 37%,
+
+5
+00:00:07,854 --> 00:00:09,577
+so a flush is possible
+
+6
+00:00:09,577 --> 00:00:11,970
+Two pairs on the board: 5%
+
+7
+00:00:11,970 --> 00:00:14,131
+Four of one suit: 4%
+
+8
+00:00:14,131 --> 00:00:15,967
+Three of a kind: 2%
+
+9
+00:00:15,967 --> 00:00:17,508
+And all five of one suit:
+
+10
+00:00:17,508 --> 00:00:20,004
+about 1 time in 500

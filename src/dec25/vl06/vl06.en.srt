@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:01,585
+Why does the dealer throw away
+
+2
+00:00:01,585 --> 00:00:03,476
+the top card?
+
+3
+00:00:03,476 --> 00:00:05,284
+It's called burning a card
+
+4
+00:00:05,284 --> 00:00:06,445
+Before the flop, the turn
+
+5
+00:00:06,445 --> 00:00:07,269
+and the river,
+
+6
+00:00:07,269 --> 00:00:09,949
+one card goes face down
+
+7
+00:00:09,949 --> 00:00:12,047
+Why? If someone saw it,
+
+8
+00:00:12,047 --> 00:00:13,324
+or the card is marked,
+
+9
+00:00:13,324 --> 00:00:15,332
+they'd know the next card
+
+10
+00:00:15,332 --> 00:00:16,594
+Burned, it's out of the hand,
+
+11
+00:00:16,594 --> 00:00:19,158
+and nobody knows what it was
+
+12
+00:00:19,158 --> 00:00:20,919
+At home, burn one card
+
+13
+00:00:20,919 --> 00:00:22,254
+before each street:
+
+14
+00:00:22,254 --> 00:00:24,470
+three in every hand
+
+15
+00:00:24,470 --> 00:00:27,688
+Save this for your next game
+
+16
+00:00:27,688 --> 00:00:29,159
+Your turn: six players
+
+17
+00:00:29,159 --> 00:00:30,239
+play to the river
+
+18
+00:00:30,239 --> 00:00:31,736
+How many cards left the deck,
+
+19
+00:00:31,736 --> 00:00:32,944
+burns included?
+
+20
+00:00:32,944 --> 00:00:35,640
+Comment your answer

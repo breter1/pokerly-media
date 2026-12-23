@@ -1,0 +1,10 @@
+# vl06 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.18|Why does the dealer throw away the top card?
+3.48|6.47|It's called burning a card. Before the flop, the turn and the river, one card goes face down.
+9.95|5.38|Why? If someone saw it, or the card is marked, they'd know the next card.
+15.33|3.83|Burned, it's out of the hand, and nobody knows what it was.
+19.16|5.31|At home, burn one card before each street: three in every hand.
+24.47|3.22|Save this for your next game.
+27.69|7.95|Your turn: six players play to the river. How many cards left the deck, burns included? Comment your answer.
