@@ -1,0 +1,11 @@
+# vl04 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.22|You have three kings. Is that the nuts?
+3.52|4.06|The nuts is the best hand anyone could have with this board.
+7.58|3.22|On this flop, three kings is the nuts.
+10.80|4.87|Then a seven comes. Now eight-six makes a straight: the new nuts.
+15.67|3.08|The nuts can change with every card.
+18.76|3.55|Before a big bet, ask what the best hand is.
+22.30|3.17|Save this for your next game.
+25.48|9.38|Your turn: the board is ace, king and seven of hearts, then four, two. What's the nuts? Comment your answer.

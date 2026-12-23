@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,608
+Ace-king misses the flop
+
+2
+00:00:01,608 --> 00:00:03,351
+two times in three
+
+3
+00:00:03,351 --> 00:00:05,263
+It pairs on the flop 32%
+
+4
+00:00:05,263 --> 00:00:06,395
+of the time
+
+5
+00:00:06,395 --> 00:00:08,742
+By the turn: 41%
+
+6
+00:00:08,742 --> 00:00:10,201
+By the river: 49%,
+
+7
+00:00:10,201 --> 00:00:11,989
+still less than half
+
+8
+00:00:11,989 --> 00:00:13,808
+But it still wins 65%
+
+9
+00:00:13,808 --> 00:00:15,190
+against one random hand,
+
+10
+00:00:15,190 --> 00:00:17,365
+because that hand misses too
+
+11
+00:00:17,365 --> 00:00:18,906
+So when ace-king misses,
+
+12
+00:00:18,906 --> 00:00:21,169
+ace-high can still be best

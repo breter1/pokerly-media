@@ -1,0 +1,10 @@
+# vc04 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.05|Ace-king misses the flop two times in three.
+3.35|3.04|It pairs on the flop 32 percent of the time.
+6.39|2.35|By the turn, 41 percent.
+8.74|3.25|By the river, 49 percent, still less than half.
+11.99|5.38|But it still wins 65 percent against one random hand, because that hand misses too.
+17.36|3.80|So when ace-king misses, ace-high can still be best.
+21.17|3.50|Save this chart for your next game.
