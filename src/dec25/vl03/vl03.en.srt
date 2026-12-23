@@ -1,0 +1,75 @@
+1
+00:00:00,300 --> 00:00:01,446
+The betting is over
+
+2
+00:00:01,446 --> 00:00:04,079
+Who shows their cards first?
+
+3
+00:00:04,079 --> 00:00:06,419
+It depends on the river
+
+4
+00:00:06,419 --> 00:00:07,902
+If someone bet on the river,
+
+5
+00:00:07,902 --> 00:00:11,152
+the last player to bet or raise shows first
+
+6
+00:00:11,152 --> 00:00:12,739
+The player who called shows next,
+
+7
+00:00:12,739 --> 00:00:14,606
+or gives up
+
+8
+00:00:14,606 --> 00:00:15,613
+If everyone checked,
+
+9
+00:00:15,613 --> 00:00:18,457
+the first player left of the button shows first
+
+10
+00:00:18,457 --> 00:00:21,400
+Then the others, in turn, clockwise
+
+11
+00:00:21,400 --> 00:00:22,348
+Beaten?
+
+12
+00:00:22,348 --> 00:00:23,974
+You don't have to show
+
+13
+00:00:23,974 --> 00:00:26,851
+Throw your cards away face down
+
+14
+00:00:26,851 --> 00:00:29,976
+Save this for your next game
+
+15
+00:00:29,976 --> 00:00:32,155
+Your turn: on the river, you bet,
+
+16
+00:00:32,155 --> 00:00:33,014
+Leo raises,
+
+17
+00:00:33,014 --> 00:00:34,187
+and you call
+
+18
+00:00:34,187 --> 00:00:35,545
+Who shows first?
+
+19
+00:00:35,545 --> 00:00:38,250
+Comment your answer

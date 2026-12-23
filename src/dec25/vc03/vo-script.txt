@@ -1,0 +1,11 @@
+# vc03 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|4.03|Suited cards look strong. But how much do they really add?
+4.33|5.37|Ace-king wins 65 percent against one random hand. Suited: 67.
+9.69|2.86|King-queen: 61, suited 63.
+12.55|2.44|Nine-eight: 48, suited 51.
+14.99|2.86|Seven-six: 42, suited 45.
+17.85|3.06|Seven-two: 35, suited 38.
+20.91|5.71|The same suit adds only about 2 to 4 points. Suited seven-two is still a fold.
+26.62|3.36|Save this chart for your next game.

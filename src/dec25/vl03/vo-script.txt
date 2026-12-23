@@ -1,0 +1,12 @@
+# vl03 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.78|The betting is over. Who shows their cards first?
+4.08|2.34|It depends on the river.
+6.42|4.73|If someone bet on the river, the last player to bet or raise shows first.
+11.15|3.45|The player who called shows next, or gives up.
+14.61|3.85|If everyone checked, the first player left of the button shows first.
+18.46|2.94|Then the others, in turn, clockwise.
+21.40|5.45|Beaten? You don't have to show. Throw your cards away face down.
+26.85|3.13|Save this for your next game.
+29.98|8.27|Your turn: on the river, you bet, Leo raises, and you call. Who shows first? Comment your answer.
