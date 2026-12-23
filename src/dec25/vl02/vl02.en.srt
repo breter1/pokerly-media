@@ -1,0 +1,83 @@
+1
+00:00:00,300 --> 00:00:02,015
+King, ace, two, three, four
+
+2
+00:00:02,015 --> 00:00:03,940
+Is that a straight?
+
+3
+00:00:03,940 --> 00:00:04,645
+No
+
+4
+00:00:04,645 --> 00:00:07,719
+A straight can't go round the corner
+
+5
+00:00:07,719 --> 00:00:08,795
+The ace can be high:
+
+6
+00:00:08,795 --> 00:00:11,198
+ten to ace, the best straight
+
+7
+00:00:11,198 --> 00:00:11,717
+Or low:
+
+8
+00:00:11,717 --> 00:00:13,423
+ace to five
+
+9
+00:00:13,423 --> 00:00:15,484
+But never in the middle
+
+10
+00:00:15,484 --> 00:00:17,686
+Ace to five is the lowest straight
+
+11
+00:00:17,686 --> 00:00:19,021
+The ace counts as a one,
+
+12
+00:00:19,021 --> 00:00:21,353
+so two to six beats it
+
+13
+00:00:21,353 --> 00:00:22,812
+So the ace goes on top,
+
+14
+00:00:22,812 --> 00:00:24,113
+or at the bottom
+
+15
+00:00:24,113 --> 00:00:26,200
+Never round the corner
+
+16
+00:00:26,200 --> 00:00:29,511
+Save this for your next game
+
+17
+00:00:29,511 --> 00:00:34,581
+Your turn: the board is two, three, four, nine, king
+
+18
+00:00:34,581 --> 00:00:35,893
+You have ace-five
+
+19
+00:00:35,893 --> 00:00:37,495
+Leo has five-six
+
+20
+00:00:37,495 --> 00:00:38,494
+Who wins?
+
+21
+00:00:38,494 --> 00:00:41,130
+Comment your answer

@@ -1,0 +1,12 @@
+# vc02 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.38|Do you play every king? Not with two different suits.
+3.68|2.81|King-queen: raise from both seats.
+6.49|4.71|King-jack: sometimes first to act, a raise on the button.
+11.20|3.69|King-ten: fold first to act, raise on the button.
+14.90|1.79|King-nine: the same.
+16.69|3.46|King-eight: fold first, and only sometimes on the button.
+20.15|2.73|King-seven: fold it from both.
+22.87|5.85|The lower the second card, the more often you pair your king and still lose to a better one.
+28.72|3.64|Save this chart for your next game.

@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:01,608
+Do you play every king?
+
+2
+00:00:01,608 --> 00:00:03,676
+Not with two different suits
+
+3
+00:00:03,676 --> 00:00:06,487
+King-queen: raise from both seats
+
+4
+00:00:06,487 --> 00:00:09,514
+King-jack: sometimes first to act,
+
+5
+00:00:09,514 --> 00:00:11,202
+a raise on the button
+
+6
+00:00:11,202 --> 00:00:13,428
+King-ten: fold first to act,
+
+7
+00:00:13,428 --> 00:00:14,896
+raise on the button
+
+8
+00:00:14,896 --> 00:00:16,686
+King-nine: the same
+
+9
+00:00:16,686 --> 00:00:18,145
+King-eight: fold first,
+
+10
+00:00:18,145 --> 00:00:20,147
+and only sometimes on the button
+
+11
+00:00:20,147 --> 00:00:22,873
+King-seven: fold it from both
+
+12
+00:00:22,873 --> 00:00:24,286
+The lower the second card,
+
+13
+00:00:24,286 --> 00:00:26,167
+the more often you pair your king
+
+14
+00:00:26,167 --> 00:00:28,721
+and still lose to a better one

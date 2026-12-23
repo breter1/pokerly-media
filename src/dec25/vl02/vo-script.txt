@@ -1,0 +1,12 @@
+# vl02 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.64|King, ace, two, three, four. Is that a straight?
+3.94|3.78|No. A straight can't go round the corner.
+7.72|3.48|The ace can be high: ten to ace, the best straight.
+11.20|2.22|Or low: ace to five.
+13.42|2.06|But never in the middle.
+15.48|5.87|Ace to five is the lowest straight. The ace counts as a one, so two to six beats it.
+21.35|4.85|So the ace goes on top, or at the bottom. Never round the corner.
+26.20|3.31|Save this for your next game.
+29.51|11.62|Your turn: the board is two, three, four, nine, king. You have ace-five. Leo has five-six. Who wins? Comment your answer.
