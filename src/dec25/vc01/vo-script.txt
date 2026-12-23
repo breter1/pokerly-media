@@ -1,0 +1,12 @@
+# vc01 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.33|Everyone calls seven-two the worst hand in poker
+3.63|4.04|Against one random hand, it wins about 35 percent.
+7.67|2.45|But four hands are even worse
+10.11|1.28|Five-two,
+11.39|1.28|six-two,
+12.66|1.38|four-two,
+14.04|3.38|and the very worst: three-two, at 32 percent.
+17.41|4.13|With a three as your best card, you almost never win when nobody pairs
+21.54|5.04|All five are folds from every seat. Save this chart.

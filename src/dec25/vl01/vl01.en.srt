@@ -1,0 +1,103 @@
+1
+00:00:00,300 --> 00:00:02,549
+You turn over your cards and say nothing
+
+2
+00:00:02,549 --> 00:00:03,675
+But you have a flush
+
+3
+00:00:03,675 --> 00:00:05,751
+Do you still win?
+
+4
+00:00:05,751 --> 00:00:06,107
+Yes
+
+5
+00:00:06,107 --> 00:00:07,048
+The cards speak,
+
+6
+00:00:07,048 --> 00:00:08,712
+not your words
+
+7
+00:00:08,712 --> 00:00:10,775
+The dealer reads the cards on the table,
+
+8
+00:00:10,775 --> 00:00:13,467
+and the best hand wins
+
+9
+00:00:13,467 --> 00:00:15,054
+Next: you think you've lost,
+
+10
+00:00:15,054 --> 00:00:17,736
+and throw your cards away face down
+
+11
+00:00:17,736 --> 00:00:19,137
+That hand is dead
+
+12
+00:00:19,137 --> 00:00:20,159
+It can't win,
+
+13
+00:00:20,159 --> 00:00:22,630
+even if it was the best
+
+14
+00:00:22,630 --> 00:00:24,426
+Last one: you show one card
+
+15
+00:00:24,426 --> 00:00:26,156
+and say flush
+
+16
+00:00:26,156 --> 00:00:26,733
+Not enough
+
+17
+00:00:26,733 --> 00:00:29,285
+To win, you show both cards
+
+18
+00:00:29,285 --> 00:00:31,220
+So never throw your cards away early
+
+19
+00:00:31,220 --> 00:00:31,917
+Show them,
+
+20
+00:00:31,917 --> 00:00:34,086
+and let them speak
+
+21
+00:00:34,086 --> 00:00:37,490
+Save this for your next game
+
+22
+00:00:37,490 --> 00:00:39,913
+Your turn: you show two pair
+
+23
+00:00:39,913 --> 00:00:40,935
+Leo says flush,
+
+24
+00:00:40,935 --> 00:00:43,024
+and throws the cards away face down
+
+25
+00:00:43,024 --> 00:00:43,814
+Who wins?
+
+26
+00:00:43,814 --> 00:00:46,550
+Comment your answer

@@ -1,0 +1,13 @@
+# vl01 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|5.45|You turn over your cards and say nothing. But you have a flush. Do you still win?
+5.75|2.96|Yes. The cards speak, not your words.
+8.71|4.76|The dealer reads the cards on the table, and the best hand wins.
+13.47|4.27|Next: you think you've lost, and throw your cards away face down.
+17.74|4.89|That hand is dead. It can't win, even if it was the best.
+22.63|3.53|Last one: you show one card and say flush.
+26.16|3.13|Not enough. To win, you show both cards.
+29.29|4.80|So never throw your cards away early. Show them, and let them speak.
+34.09|3.40|Save this for your next game.
+37.49|9.06|Your turn: you show two pair. Leo says flush, and throws the cards away face down. Who wins? Comment your answer.
