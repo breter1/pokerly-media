@@ -1,0 +1,9 @@
+# vl08 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|5.41|You and Leo split a pot of 25. 12 each, one chip left. Who gets it?
+5.71|3.15|The first winner to the left of the dealer button.
+8.86|3.55|That's the winner who acts first after the flop.
+12.41|5.26|Only big chips in the pot? Break one down to the smallest chip first.
+17.67|3.17|Save this for your next game.
+20.84|9.58|Your turn: you're on the button, Leo is the small blind. You split a pot of 25. Who gets 13? Comment your answer.

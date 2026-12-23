@@ -1,0 +1,13 @@
+# vc08 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.70|These hands look playable. First to act, fold them.
+4.00|2.11|Ace-nine offsuit: fold.
+6.12|1.70|King-ten: fold.
+7.81|1.60|Queen-jack: fold.
+9.42|1.84|Jack-ten: fold.
+11.25|1.84|Queen-eight suited: fold.
+13.09|2.37|Six-five suited: fold.
+15.45|3.47|But on the button, with only the blinds left, raise every one.
+18.92|4.92|First to act, five players still come after you, and one often has you beat.
+23.84|3.37|Save this chart for your next game.

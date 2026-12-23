@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:01,922
+These hands look playable
+
+2
+00:00:01,922 --> 00:00:04,001
+First to act, fold them
+
+3
+00:00:04,001 --> 00:00:06,116
+Ace-nine offsuit: fold
+
+4
+00:00:06,116 --> 00:00:07,813
+King-ten: fold
+
+5
+00:00:07,813 --> 00:00:09,417
+Queen-jack: fold
+
+6
+00:00:09,417 --> 00:00:11,253
+Jack-ten: fold
+
+7
+00:00:11,253 --> 00:00:13,089
+Queen-eight suited: fold
+
+8
+00:00:13,089 --> 00:00:15,454
+Six-five suited: fold
+
+9
+00:00:15,454 --> 00:00:16,240
+But on the button,
+
+10
+00:00:16,240 --> 00:00:17,424
+with only the blinds left,
+
+11
+00:00:17,424 --> 00:00:18,923
+raise every one
+
+12
+00:00:18,923 --> 00:00:20,324
+First to act, five players
+
+13
+00:00:20,324 --> 00:00:21,520
+still come after you,
+
+14
+00:00:21,520 --> 00:00:23,842
+and one often has you beat
