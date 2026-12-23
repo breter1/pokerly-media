@@ -1,0 +1,11 @@
+# vc09 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.56|Suited connectors look pretty. But where do you play them?
+3.86|3.14|Ten-nine suited: raise from every seat.
+7.00|4.48|Eight-seven: sometimes first to act, then from the hijack on.
+11.48|3.79|Six-five: from the cutoff on, sometimes the hijack.
+15.27|2.07|Four-three: only on the button.
+17.34|2.27|Three-two: never.
+19.61|3.06|The lower the cards, the later your seat should be.
+22.67|3.64|Save this chart for your next game.

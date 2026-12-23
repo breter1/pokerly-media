@@ -1,0 +1,10 @@
+# vl09 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|4.29|The hand is over. Leo was the big blind. Who's next?
+4.59|2.53|Everything moves one seat to the left:
+7.12|3.48|the button, the small blind and the big blind.
+10.60|3.62|So Ana, on Leo's left, is the big blind next.
+14.22|3.64|That way, everyone pays each blind once a round.
+17.86|3.31|Save this for your next game.
+21.17|7.20|Your turn: you're the small blind this hand. What are you next hand? Comment your answer.

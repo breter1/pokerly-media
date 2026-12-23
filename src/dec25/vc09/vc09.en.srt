@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,119
+Suited connectors look pretty
+
+2
+00:00:02,119 --> 00:00:03,861
+But where do you play them?
+
+3
+00:00:03,861 --> 00:00:05,146
+Ten-nine suited:
+
+4
+00:00:05,146 --> 00:00:06,997
+raise from every seat
+
+5
+00:00:06,997 --> 00:00:09,559
+Eight-seven: sometimes first to act,
+
+6
+00:00:09,559 --> 00:00:11,480
+then from the hijack on
+
+7
+00:00:11,480 --> 00:00:13,555
+Six-five: from the cutoff on,
+
+8
+00:00:13,555 --> 00:00:15,267
+sometimes the hijack
+
+9
+00:00:15,267 --> 00:00:17,335
+Four-three: only on the button
+
+10
+00:00:17,335 --> 00:00:19,607
+Three-two: never
+
+11
+00:00:19,607 --> 00:00:20,614
+The lower the cards,
+
+12
+00:00:20,614 --> 00:00:22,668
+the later your seat should be
