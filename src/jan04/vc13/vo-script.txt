@@ -1,0 +1,10 @@
+# vc13 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|3.38|Connected cards, but two different suits. Do you play them?
+3.68|3.32|Ten-nine: fold first to act, raise on the button.
+7.00|3.55|Nine-eight: fold first, and only sometimes on the button.
+10.55|2.58|Eight-seven: fold from both.
+13.13|3.62|Seven-six, six-five, five-four: fold them all.
+16.75|6.41|With two suits, you almost never make a flush, and a straight comes only about 1 time in 11.
+23.16|3.45|Save this chart for your next game.

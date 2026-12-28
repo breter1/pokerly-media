@@ -1,0 +1,9 @@
+# vl13 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|5.17|One deck: 52 cards. How many players can it deal in one hand of hold'em?
+5.47|8.75|Each player gets two cards. The board takes five. And the dealer burns three: one before the flop, the turn and the river.
+14.22|6.47|So up to 22 players: 44 cards, plus 5, plus 3 makes exactly 52.
+20.69|4.24|Real tables seat 9 or 10, and online, 6 is common.
+24.94|3.17|Save this for your next game.
+28.11|7.85|Your turn: eight players. After the river, how many cards are left in the deck? Comment your answer.

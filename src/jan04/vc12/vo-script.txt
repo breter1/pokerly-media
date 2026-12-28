@@ -1,0 +1,11 @@
+# vc12 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|2.59|Suited tens: how low can you go?
+2.89|2.30|Ten-nine: raise from every seat.
+5.19|3.60|Ten-eight: fold first to act, raise on the button.
+8.79|1.84|Ten-seven: the same.
+10.62|3.18|Ten-six: the same again, the lowest one you raise.
+13.81|3.76|Ten-five and ten-four: fold, even on the button.
+17.56|4.41|Ten-six is the lowest ten that can still make a straight with both cards.
+21.97|3.55|Save this chart for your next game.

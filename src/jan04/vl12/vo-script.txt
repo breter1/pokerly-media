@@ -1,0 +1,9 @@
+# vl12 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|5.64|Ben bets 100. You have 40 on the table and 100 more in your pocket. Can you add it now?
+5.94|5.08|No. Table stakes: you only play the chips on the table when the hand starts.
+11.02|5.36|But you can still call, all in for your 40. Ben gets the other 60 back.
+16.38|3.27|Want more chips? Add them between hands.
+19.64|3.08|Save this for your next game.
+22.72|11.02|Your turn: you have 50 on the table. Ben goes all in for 200. You call, and you win. How much of Ben's money do you win? Comment your answer.

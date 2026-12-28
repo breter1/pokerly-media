@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:01,272
+Suited tens:
+
+2
+00:00:01,272 --> 00:00:02,886
+how low can you go?
+
+3
+00:00:02,886 --> 00:00:05,186
+Ten-nine: raise from every seat
+
+4
+00:00:05,186 --> 00:00:07,307
+Ten-eight: fold first to act,
+
+5
+00:00:07,307 --> 00:00:08,787
+raise on the button
+
+6
+00:00:08,787 --> 00:00:10,623
+Ten-seven: the same
+
+7
+00:00:10,623 --> 00:00:12,001
+Ten-six: the same again,
+
+8
+00:00:12,001 --> 00:00:13,806
+the lowest one you raise
+
+9
+00:00:13,806 --> 00:00:15,323
+Ten-five and ten-four:
+
+10
+00:00:15,323 --> 00:00:17,564
+fold, even on the button
+
+11
+00:00:17,564 --> 00:00:19,139
+Ten-six is the lowest ten
+
+12
+00:00:19,139 --> 00:00:20,196
+that can still make a straight
+
+13
+00:00:20,196 --> 00:00:21,972
+with both cards

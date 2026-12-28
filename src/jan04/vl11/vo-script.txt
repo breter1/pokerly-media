@@ -1,0 +1,10 @@
+# vl11 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|6.52|Six players each put 10 in before the cards are dealt. Nobody bets before the flop. What's that?
+6.82|4.48|A bomb pot: everyone puts in the same amount, before the deal.
+11.29|4.36|Then there's no betting before the flop. The flop comes straight away.
+15.65|3.59|From there it plays as normal, starting on the button's left.
+19.24|3.55|It's a house rule, so agree on the amount first.
+22.79|3.22|Save this for your next game.
+26.01|8.74|Your turn: nine players each put in 4. Then Mia folds on the flop. How much is in the pot? Comment your answer.

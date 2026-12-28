@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,572
+Ace-king, all in before the flop
+
+2
+00:00:02,572 --> 00:00:04,372
+How often does it win?
+
+3
+00:00:04,372 --> 00:00:07,090
+Against aces: only 7%
+
+4
+00:00:07,090 --> 00:00:09,019
+Against kings: 30%
+
+5
+00:00:09,019 --> 00:00:10,803
+Pocket twos: 47%,
+
+6
+00:00:10,803 --> 00:00:12,434
+close to a coin flip
+
+7
+00:00:12,434 --> 00:00:14,967
+Seven-six suited: 58%
+
+8
+00:00:14,967 --> 00:00:17,314
+Seven-two: 67%
+
+9
+00:00:17,314 --> 00:00:19,864
+And king-queen: 74%
+
+10
+00:00:19,864 --> 00:00:20,801
+When the other hand holds
+
+11
+00:00:20,801 --> 00:00:22,113
+your ace or your king,
+
+12
+00:00:22,113 --> 00:00:24,133
+one of you is far ahead

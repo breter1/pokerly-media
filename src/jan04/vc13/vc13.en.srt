@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:01,156
+Connected cards,
+
+2
+00:00:01,156 --> 00:00:02,270
+but two different suits
+
+3
+00:00:02,270 --> 00:00:03,676
+Do you play them?
+
+4
+00:00:03,676 --> 00:00:05,518
+Ten-nine: fold first to act,
+
+5
+00:00:05,518 --> 00:00:06,998
+raise on the button
+
+6
+00:00:06,998 --> 00:00:08,515
+Nine-eight: fold first,
+
+7
+00:00:08,515 --> 00:00:10,552
+and only sometimes on the button
+
+8
+00:00:10,552 --> 00:00:13,131
+Eight-seven: fold from both
+
+9
+00:00:13,131 --> 00:00:15,206
+Seven-six, six-five, five-four:
+
+10
+00:00:15,206 --> 00:00:16,750
+fold them all
+
+11
+00:00:16,750 --> 00:00:17,629
+With two suits,
+
+12
+00:00:17,629 --> 00:00:19,533
+you almost never make a flush,
+
+13
+00:00:19,533 --> 00:00:20,787
+and a straight comes only
+
+14
+00:00:20,787 --> 00:00:23,155
+about 1 time in 11

@@ -1,0 +1,12 @@
+# vc11 — English voiceover
+# voice: ElevenLabs Brian (eleven_multilingual_v2)
+# start|slot|text   (seconds; slot is the time before the next line starts)
+0.30|4.07|Ace-king, all in before the flop. How often does it win?
+4.37|2.72|Against aces: only 7%.
+7.09|1.93|Against kings: 30%.
+9.02|3.41|Pocket twos: 47%, close to a coin flip.
+12.43|2.53|Seven-six suited: 58%.
+14.97|2.35|Seven-two: 67%.
+17.31|2.55|And king-queen: 74%.
+19.86|4.27|When the other hand holds your ace or your king, one of you is far ahead.
+24.13|3.88|Save this chart for your next all-in.

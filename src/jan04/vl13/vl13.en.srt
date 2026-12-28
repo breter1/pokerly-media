@@ -1,0 +1,75 @@
+1
+00:00:00,300 --> 00:00:02,061
+One deck: 52 cards
+
+2
+00:00:02,061 --> 00:00:03,280
+How many players can it deal
+
+3
+00:00:03,280 --> 00:00:05,472
+in one hand of hold'em?
+
+4
+00:00:05,472 --> 00:00:07,233
+Each player gets two cards
+
+5
+00:00:07,233 --> 00:00:08,650
+The board takes five
+
+6
+00:00:08,650 --> 00:00:10,577
+And the dealer burns three:
+
+7
+00:00:10,577 --> 00:00:11,982
+one before the flop,
+
+8
+00:00:11,982 --> 00:00:14,220
+the turn and the river
+
+9
+00:00:14,220 --> 00:00:15,923
+So up to 22 players:
+
+10
+00:00:15,923 --> 00:00:18,303
+44 cards, plus 5, plus 3
+
+11
+00:00:18,303 --> 00:00:20,693
+makes exactly 52
+
+12
+00:00:20,693 --> 00:00:22,187
+Real tables seat 9 or 10,
+
+13
+00:00:22,187 --> 00:00:24,937
+and online, 6 is common
+
+14
+00:00:24,937 --> 00:00:28,109
+Save this for your next game
+
+15
+00:00:28,109 --> 00:00:30,218
+Your turn: eight players
+
+16
+00:00:30,218 --> 00:00:31,275
+After the river,
+
+17
+00:00:31,275 --> 00:00:32,355
+how many cards are left
+
+18
+00:00:32,355 --> 00:00:33,307
+in the deck?
+
+19
+00:00:33,307 --> 00:00:35,960
+Comment your answer
